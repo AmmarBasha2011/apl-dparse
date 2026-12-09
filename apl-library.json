@@ -1,20 +1,20 @@
 {
-  "name": "dparse",
-  "package": "dparse",
-  "version": "1.0.0",
-  "title": "مكتبة dparse — مكتبة dparse للغة APL للغة APL",
-  "description": "مكتبة dparse للغة APL. كلمات عربية للغة APL تلف حزمة dparse.",
-  "entry": "dparse_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dparse"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dparse"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dparse"
+ "name": "dparse",
+ "package": "dparse",
+ "version": "1.0.0",
+ "title": "مكتبة dparse للغة APL",
+ "description": "مكتبة dparse للغة APL. كلمات عربية للغة APL تلف حزمة dparse.",
+ "entry": "dparse_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dparse"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dparse"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dparse"
 }
